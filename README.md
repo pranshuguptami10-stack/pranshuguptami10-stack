@@ -11,13 +11,6 @@ I'm a Computer Science student passionate about building innovative solutions, e
 - 🧠 Strengthening my problem-solving and programming skills.
 - 🚀 Experimenting with AI-powered tools and automation.
 
-### 🎯 Current Goals
-
-- Become an AI/ML Engineer.
-- Build impactful real-world projects.
-- Contribute to open-source communities.
-- Continuously learn, experiment, and grow.
-
 ### 🤝 Let's Connect!
 
 Always open to collaborating on interesting projects, exploring new technologies, and connecting with fellow developers.
